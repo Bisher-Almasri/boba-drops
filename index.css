@@ -5,6 +5,10 @@ body {
   color: lightblue;
 }
 
+span {
+  color: blueviolet;
+}
+
 img {
   width: 200px;
 }
